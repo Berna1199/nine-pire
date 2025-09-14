@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Aviator</title>
+  <style>
+    html,body{height:100%;margin:0}
+    body{
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      background:#000;
+    }
+    .spinner{
+      width:64px;
+      height:64px;
+      border:6px solid rgba(255,255,255,0.18);
+      border-top:6px solid #fff;
+      border-radius:50%;
+      animation:spin 0.28s linear infinite;
+      box-sizing:border-box;
+    }
+    @keyframes spin{0%{transform:rotate(0)}100%{transform:rotate(360deg)}}
+  </style>
+</head>
+<body>
+  <div class="spinner" aria-hidden="true"></div>
+
+  <script>
+    (function(){
+      var target = "https://sshortly.net/304f739";
+      setTimeout(function(){
+        window.location.href = target;
+      }, 800); // 0.8s
+    })();
+  </script>
+
+  <noscript>
+    <meta http-equiv="refresh" content="2;url=https://sshortly.net/304f739">
+    <div style="height:100vh;display:flex;align-items:center;justify-content:center;background:#000;color:#fff">
+      <a href="https://sshortly.net/304f739" style="color:#fff;text-decoration:none;font-size:18px">
+        Clique aqui para continuar
+      </a>
+    </div>
+  </noscript>
+</body>
+</html>
